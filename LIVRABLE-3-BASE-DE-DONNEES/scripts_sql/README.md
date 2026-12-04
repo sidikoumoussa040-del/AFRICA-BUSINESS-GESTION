@@ -9,6 +9,7 @@ Ces scripts permettent de créer le schéma relationnel de la base AFRICA_BUSINE
 3. `03_contraintes_et_relations.sql`
 4. `04_vues_et_declencheurs.sql`
 5. `05_requetes_gestion.sql` (requêtes à lancer individuellement selon le besoin)
+6. `06_compte_lecture_seule_modele.sql` (modèle à adapter et exécuter uniquement sur le serveur cloud)
 
 ## Prérequis
 
