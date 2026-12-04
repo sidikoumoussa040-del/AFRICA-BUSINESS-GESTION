@@ -6,26 +6,23 @@
 
 ## Présentation
 
-Ce dépôt regroupe les livrables du projet de conception et de développement d'un dispositif informatisé de gestion pour **AFRICA BUSINESS SARL**, entreprise de vente de matériels informatiques et de fournitures de bureau.
+Ce dépôt regroupe les trois livrables du projet de conception d'un dispositif informatisé de gestion pour **AFRICA BUSINESS SARL**, entreprise de vente de matériels informatiques et de fournitures de bureau.
 
-Le projet vise à centraliser les données et les opérations relatives aux clients, ventes, stocks, fournisseurs, approvisionnements, factures, paiements et utilisateurs.
+Le système vise à centraliser la gestion des clients, ventes, stocks, fournisseurs, approvisionnements, factures, paiements et utilisateurs.
 
-## Accès aux diagrammes
+## Livrables
 
-Les diagrammes UML et les modèles réalisés dans Lucidchart sont accessibles dans le dossier partagé du projet :
-
-**[Ouvrir le dossier Gestion_entreprise dans Lucidchart](https://lucid.app/folder/invitations/accept?invitationId=inv_2ec6dcf5-fb95-42f5-983f-96ce4a450ac7)**
-
-## Organisation des livrables
-
-| Répertoire | Contenu |
+| Livrable | Contenu |
 |---|---|
-| [LIVRABLE-1-ANALYSE-FONCTIONNELLE](./LIVRABLE-1-ANALYSE-FONCTIONNELLE/) | Analyse de l'existant, acteurs, besoins, règles et spécifications fonctionnelles |
-| [LIVRABLE-2-MODELISATION-UML](./LIVRABLE-2-MODELISATION-UML/) | Documentation UML et références vers les diagrammes Lucidchart |
-| [LIVRABLE-3-BASE-DE-DONNEES](./LIVRABLE-3-BASE-DE-DONNEES/) | Conception Merise, scripts MySQL, requêtes, administration et sauvegardes |
-| [ressources](./ressources/) | Ressources générales et références du projet |
+| [Livrable 1 — Analyse fonctionnelle](./LIVRABLE-1-ANALYSE-FONCTIONNELLE/analyse_fonctionnelle.pdf) | Rapport complet d'analyse fonctionnelle au format PDF |
+| [Livrable 2 — Modélisation UML](./LIVRABLE-2-MODELISATION-UML/liens_lucidchart.md) | Fichier Markdown donnant accès au dossier des diagrammes UML dans Lucidchart |
+| [Livrable 3 — Base de données](./LIVRABLE-3-BASE-DE-DONNEES/) | PDF de modélisation MCD/MLD et PDF du MPD, des scripts SQL et des réponses aux requêtes |
 
-## Règles métier essentielles
+## Accès aux diagrammes UML
+
+[Ouvrir le dossier Gestion_entreprise dans Lucidchart](https://lucid.app/folder/invitations/accept?invitationId=inv_2ec6dcf5-fb95-42f5-983f-96ce4a450ac7)
+
+## Principales règles métier
 
 - Une vente validée décrémente automatiquement le stock.
 - Une vente validée génère exactement une facture, sans TVA.
@@ -36,25 +33,24 @@ Les diagrammes UML et les modèles réalisés dans Lucidchart sont accessibles d
 
 ## Technologies et méthodes
 
-- **Analyse et modélisation :** UML 2.x, Merise
+- **Analyse et modélisation :** UML 2.x et Merise
 - **Base de données :** MySQL
-- **Documentation :** LaTeX, Markdown
+- **Documentation :** PDF, LaTeX et Markdown
 - **Diagrammes :** Lucidchart
 
-## État d'avancement
-
-Le dépôt est organisé autour des trois livrables. Les documents, modèles et scripts seront ajoutés et validés progressivement. Un fichier de suivi est disponible dans chaque livrable.
-
-## Arborescence
+## Arborescence cible
 
 ```text
 AFRICA-BUSINESS-GESTION/
+├── README.md
+├── .gitignore
 ├── LIVRABLE-1-ANALYSE-FONCTIONNELLE/
+│   └── analyse_fonctionnelle.pdf
 ├── LIVRABLE-2-MODELISATION-UML/
-├── LIVRABLE-3-BASE-DE-DONNEES/
-└── ressources/
+│   └── liens_lucidchart.md
+└── LIVRABLE-3-BASE-DE-DONNEES/
+    ├── modelisation_MCD_MLD.pdf
+    └── MPD_et_requetes_SQL.pdf
 ```
 
-## Licence
-
-Aucune licence de réutilisation n'est définie pour le moment.
+Les fichiers PDF seront ajoutés une fois les documents finalisés.
