@@ -36,7 +36,7 @@ SELECT v.numero_vente, p.reference_produit, p.designation,
 FROM ligne_vente lv
 JOIN vente v ON v.id_vente = lv.id_vente
 JOIN produit p ON p.id_produit = lv.id_produit
-WHERE v.numero_vente = :numero_vente;
+WHERE v.numero_vente = 'NUMERO-VENTE-A-REMPLACER';
 
 -- 5. Factures et état de paiement.
 SELECT numero_facture, date_facture, nom_client,
